@@ -41,8 +41,8 @@
             <navigation type="string">OPN</navigation>
             <all-aspect type="bool">true</all-aspect>                     
             <max-fire-range-nm type="double">12.5</max-fire-range-nm> <!-- source: navair.navy.gov (reduced) -->
-            <FCS-field-deg type="int">67.5</FCS-field-deg>            <!-- Larger than aim-9l -->            
-            <seeker-field-deg type="int">81.5</seeker-field-deg>                 <!-- source: CNATRA P-825 -->
+            <FCS-field-deg type="double">67.5</FCS-field-deg>            <!-- Larger than aim-9l -->            
+            <seeker-field-deg type="double">81.5</seeker-field-deg>                 <!-- source: CNATRA P-825 -->
             <max-g type="int">45</max-g>                                  <!-- source: CNATRA P-825 -->
             <thrust-lbf-stage-1 type="double">2880</thrust-lbf-stage-1><!-- source: CNATRA P-825 -->
             <thrust-lbf-stage-2 type="double">0.0</thrust-lbf-stage-2>    
