@@ -95,6 +95,32 @@ cursorDown = maketimer(rate,yDown);
 cursorLeft = maketimer(rate,xLeft);
 cursorRight = maketimer(rate,xRight);
 
+# Arrow keys: slew the Maverick seeker only while the keyboard toggle is on,
+# otherwise do what FlightGear's keyboard.xml does for the same key.
+var arrowKey = func(dir) {
+    if (getprop("A-10/controls/keyboard-slews-maverick")) {
+        if (dir == "Up") cursorUp.start();
+        elsif (dir == "Down") cursorDown.start();
+        elsif (dir == "Left") cursorLeft.start();
+        else cursorRight.start();
+        return;
+    }
+    var replay = getprop("/sim/freeze/replay-state");
+    if (dir == "Up") {
+        if (replay) controls.speedup(1);
+        else controls.incElevator(0.05, -100);
+    } elsif (dir == "Down") {
+        if (replay) controls.speedup(-1);
+        else controls.incElevator(-0.05, 100);
+    } elsif (dir == "Left") {
+        if (replay) controls.replaySkip(-5);
+        else controls.incAileron(-0.05, -1.0);
+    } else {
+        if (replay) controls.replaySkip(5);
+        else controls.incAileron(0.05, 1.0);
+    }
+};
+
 setlistener("A-10/stations/station[2]/selected",mavUpdate);
 setlistener("A-10/stations/station[8]/selected",mavUpdate);
 setlistener("controls/armament/trigger",mavUpdate);
