@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+
+<PropertyList>
+	<name>A10-keyboard</name>
+	<width>300</width>
+	<height>110</height>
+	<modal>false</modal>
+
+	<text>
+		<x>10</x>
+		<y>80</y>
+		<label>Keyboard Settings</label>
+	</text>
+
+	<checkbox>
+		<x>20</x>
+		<y>45</y>
+		<width>20</width>
+		<height>20</height>
+		<label>Keyboard slews Maverick (arrow keys)</label>
+		<property>/A-10/controls/keyboard-slews-maverick</property>
+		<live>true</live>
+		<binding>
+			<command>dialog-apply</command>
+		</binding>
+	</checkbox>
+
+	<button>
+		<x>120</x>
+		<y>10</y>
+		<legend>Close</legend>
+		<key>Esc</key>
+		<binding>
+			<command>dialog-close</command>
+		</binding>
+	</button>
+</PropertyList>

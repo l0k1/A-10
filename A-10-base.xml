@@ -720,6 +720,13 @@ Fairchild A-10 simulation config.
 						</binding>
 					</item>
 					<item>
+						<label>Keyboard Settings</label>
+						<binding>
+							<command>dialog-show</command>
+							<dialog-name>A10-keyboard</dialog-name>
+						</binding>
+					</item>
+					<item>
 					    <label>IFF/DLINK Settings</label>
 					    <binding>
 							<command>dialog-show</command>
@@ -822,6 +829,9 @@ Fairchild A-10 simulation config.
 		</stations>
 		<done type="bool">false</done>
 		<force type="double">0</force>
+		<controls>
+			<keyboard-slews-maverick type="bool">false</keyboard-slews-maverick>
+		</controls>
 		<displays>
 			<cmsc>
 				<cmsc-disp-int type="float">0.35</cmsc-disp-int>
@@ -973,7 +983,7 @@ Fairchild A-10 simulation config.
 				<repeatable type="bool">true</repeatable>
 				<binding>
 					<command>nasal</command>
-					<script>weapons.cursorDown.start()</script>
+					<script>weapons.arrowKey("Down")</script>
 				</binding>
 				<mod-up>
 					<binding>
@@ -988,7 +998,7 @@ Fairchild A-10 simulation config.
 				<repeatable type="bool">true</repeatable>
 				<binding>
 					<command>nasal</command>
-					<script>weapons.cursorLeft.start()</script>
+					<script>weapons.arrowKey("Left")</script>
 				</binding>
 				<mod-up>
 					<binding>
@@ -1003,7 +1013,7 @@ Fairchild A-10 simulation config.
 				<repeatable type="bool">true</repeatable>
 				<binding>
 					<command>nasal</command>
-					<script>weapons.cursorRight.start()</script>
+					<script>weapons.arrowKey("Right")</script>
 				</binding>
 				<mod-up>
 					<binding>
@@ -1017,7 +1027,7 @@ Fairchild A-10 simulation config.
 				<repeatable type="bool">true</repeatable>
 				<binding>
 					<command>nasal</command>
-					<script>weapons.cursorUp.start()</script>
+					<script>weapons.arrowKey("Up")</script>
 				</binding>
 				<mod-up>
 					<binding>
