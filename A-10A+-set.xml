@@ -106,7 +106,7 @@
         </stores>
         <displays>
           <mpcd>
-            <holding type="int"></holding>
+            <holding type="int">0</holding>
           </mpcd>
         </displays>
     </A-10>
