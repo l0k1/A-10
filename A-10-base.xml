@@ -463,6 +463,8 @@ Fairchild A-10 simulation config.
 						<g-min archive="y" type="double">1</g-min>
 					</g-meter>
 					<tacan>
+						<!-- Control-head selector: 0 = OFF, 1 = T/R. -->
+						<mode type="int">0</mode>
 						<indicated-bearing-mag-deg type="double">0</indicated-bearing-mag-deg>
 					</tacan>
 					<vhf>
@@ -1100,6 +1102,8 @@ Fairchild A-10 simulation config.
 		    <power type="bool">true</power>
 		</iff>
 		<tacan>
+			<!-- The control-head mode listener enables this in T/R. -->
+			<serviceable type="bool">false</serviceable>
 			<switch-position>0</switch-position>
 		</tacan>
 		<radar>

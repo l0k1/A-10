@@ -586,6 +586,39 @@
 		</decrease>
 	</animation>
 
+	<!-- TACAN control head: OFF (0) and T/R (1). -->
+	<animation>
+		<type>knob</type>
+		<visible>true</visible>
+		<object-name>Tcn_select-knob</object-name>
+		<property>sim/model/A-10/instrumentation/tacan/mode</property>
+		<factor>-60</factor>
+		<axis>
+			<swap-axis-direction/> 
+			<object-name>Tcn_select-knob-axis</object-name>
+		</axis>
+		<increase>
+			<binding>
+				<command>property-adjust</command>
+				<property>sim/model/A-10/instrumentation/tacan/mode</property>
+				<step>1</step>
+				<min>0</min>
+				<max>1</max>
+				<wrap>false</wrap>
+			</binding>
+		</increase>
+		<decrease>
+			<binding>
+				<command>property-adjust</command>
+				<property>sim/model/A-10/instrumentation/tacan/mode</property>
+				<step>-1</step>
+				<min>0</min>
+				<max>1</max>
+				<wrap>false</wrap>
+			</binding>
+		</decrease>
+	</animation>
+
 	<animation>
 		<type>knob</type>
 		<visible>true</visible>

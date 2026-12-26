@@ -54,6 +54,8 @@ var tc_in_range	    = tc.getNode("in-range");
 var tc_true_hdg     = tc.getNode("indicated-bearing-true-deg");
 var tcn_ident       = tc.getNode("ident");
 var tcn_btn         = tc.getNode("switch-position");
+var tc_serviceable  = tc.getNode("serviceable", 1);
+var tacan_mode      = props.globals.getNode("sim/model/A-10/instrumentation/tacan/mode", 1);
 var tc_mag_hdg      = props.globals.getNode("sim/model/A-10/instrumentation/tacan/indicated-bearing-mag-deg");
 var heading_offset  = props.globals.getNode("instrumentation/heading-indicator-fg/offset-deg");
 var vtc_ident       = props.globals.getNode("instrumentation/nav[1]/nav-id");
@@ -78,7 +80,7 @@ var tacan_offset_apply = func {
 }
 
 var nav1_freq_update = func {
-	if ( tcn_btn.getValue() == 1 ) {
+	if ( tcn_btn.getValue() == 1 and tacan_mode.getValue() == 1 ) {
 		var tacan_freq = getprop( "instrumentation/tacan/frequencies/selected-mhz" );
 		if (! nav1_using_tacan) {
 			nav1_back = getprop( "instrumentation/nav[1]/frequencies/selected-mhz" );
@@ -93,10 +95,19 @@ var nav1_freq_update = func {
 	}
 }
 
+# The FlightGear TACAN instrument provides its complete bearing-and-range
+# solution, so the A-10 control head currently implements OFF and T/R only.
+var tacan_mode_update = func {
+	var mode = tacan_mode.getValue();
+	tc_serviceable.setBoolValue(mode == 1);
+	nav1_freq_update();
+}
+
 var launched = 0; # Used to avoid setting listeners more than once.
 if (! launched) {
 	setlistener("instrumentation/tacan/switch-position", func { nav1_freq_update(); });
 	setlistener("instrumentation/tacan/frequencies/selected-mhz", func { nav1_freq_update(); });
+	setlistener("sim/model/A-10/instrumentation/tacan/mode", func { tacan_mode_update(); });
 	launched = 1;
 }
 
@@ -243,6 +254,8 @@ var freq_startup = func {
 	## nav[1] - TACAN
 	aircraft.data.add("instrumentation/tacan/frequencies/selected-channel");
 	aircraft.data.add("instrumentation/tacan/frequencies/selected-channel[4]");
+	aircraft.data.add("sim/model/A-10/instrumentation/tacan/mode");
+	tacan_mode_update();
 	## comm[0] and nav[2] - VHF
 	change_preset(0);
 	# add all the restored pressets to a new aircraft data file
