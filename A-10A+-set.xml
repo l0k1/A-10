@@ -4,6 +4,7 @@
         <variant-id>2</variant-id>
         <variant-of>A-10A</variant-of>
         <description>Fairchild A-10A+ Thunderbolt II (YASim FDM)</description>
+        <long-description>The A-10A+ is a mid-2000s upgrade of the A-10A, flown exclusively by Air National Guard and Air Force Reserve units. It brought forward some of the critical improvements later rolled out fleet-wide with the A-10C. This simulation adds a multi-purpose colour display (MPCD) and SADL datalink, interoperable in FlightGear with most other aircraft with a datalink, allowing both friendly and hostile locations to be shared.</long-description>
         <model>
             <MFD-color> <!--Right now this is just using F-16 colours. We will want to change these at some point-->
                 <text1><!--Main text color-->

@@ -4,5 +4,6 @@
         <variant-id>1</variant-id>
         <primary-set type="bool">true</primary-set>
         <description>Fairchild A-10A Thunderbolt II (YASim FDM)</description>
+        <long-description>The A-10A Thunderbolt II is a twin-engine close air support aircraft operated exclusively by the United States Air Force, and built around the 30mm GAU-8/A cannon. This simulation includes an extensive suite of working weapons as well as multiplayer damage support.</long-description>
     </sim>
 </PropertyList>
