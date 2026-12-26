@@ -1,0 +1,6 @@
+./Models/A10_test.ac
+./Models/Liveries/paintkit.xcf
+./A-10JSB-wip.xml
+./A10JSBsim.xml
+./.gitignore
+./oprf-versions.json
