@@ -711,7 +711,7 @@ Fairchild A-10 simulation config.
 								<![CDATA[
 
 								if(getprop("/payload/armament/msg") != 1){
-								    A10.A10_dlg_syst_fail.open()
+								    fgcommand("dialog-show", {"dialog-name": "A10-system-failures"})
 								} else {
 							            screen.log.write("Can't open that when damage is on", 1, 1, 1);
 								}

@@ -83,9 +83,6 @@ var speed_toggle_flap = func {
 }
 
 
-# A-10 dialogs
-var A10_dlg_syst_fail = gui.Dialog.new("dialog","Aircraft/A-10/Dialogs/system-failures.xml");
-
 # SAS #####################
 # Stability Augmentation System.
 # - Smooths the elevator input.

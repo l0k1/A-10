@@ -776,7 +776,7 @@ Fairchild A-10 simulation config.
 						<label>System failures</label>
 						<binding>
 							<command>nasal</command>
-							<script>A10.A10_dlg_syst_fail.open()</script>
+							<script>fgcommand("dialog-show", {"dialog-name": "A10-system-failures"})</script>
 						</binding>
 					</item>
 				</menu>
