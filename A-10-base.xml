@@ -11,7 +11,50 @@ Fairchild A-10 simulation config.
 <PropertyList include="Aircraft/Generic/Human/Include/walker-include.xml">
 
 	<sim>
-		<author>Lee Elliott, Alexis Bory, David Bastien, Pinto, Steve Brown, J Maverick 16, Zorka, SammySkycrafts</author>
+		<authors>
+			<author n="0">
+				<name>Lee Elliott</name>
+				<description>Original 3D model and FDM</description>
+			</author>
+			<author n="1">
+				<name>Alexis Bory</name>
+				<description>Weapon systems, Models, Main developer 2007+</description>
+			</author>
+			<author n="2">
+				<name>David Bastien</name>
+				<description>Fuel and Engine Systems</description>
+			</author>
+			<author n="3">
+				<name>Pinto</name>
+				<description>OPRF compatibility, Initial multiplayer damage</description>
+			</author>
+			<author n="4">
+				<name>JMaverick16</name>
+				<description>Radar database updates</description>
+			</author>
+			<author n="5">
+				<name>Zorka</name>
+				<description>Weapon effects, countermeasure fixes, documentation</description>
+			</author>
+			<author n="6">
+				<name>Rob Andrew</name>
+				<nick>G-RAND</nick>
+				<description>3D Modelling - Cockpit</description>
+			</author>
+			<author n="7">
+				<name>NC-687</name>
+				<description>3D Modelling - Cockpit</description>
+			</author>
+			<author n="8">
+				<name>chrisychrisy</name>
+				<nick>christian65</nick>
+				<description>3D Modelling - Cockpit</description>
+			</author>
+			<author n="9">
+				<name>SammySkycrafts</name>
+				<description>Lead developer 2023 - Present. Weapon Systems, HUD, Displays</description>
+			</author>
+		</authors>
 		<status>production</status>
 		<minimum-fg-version>2024.1.1</minimum-fg-version>
 		<rating>
