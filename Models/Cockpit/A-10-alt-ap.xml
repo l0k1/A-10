@@ -12,6 +12,24 @@
 	</animation>
 
 
+	<!-- Flood lighting -->
+	<animation>
+		<type>material</type>
+		<object-name>mount</object-name>
+		<object-name>sel-switch</object-name>
+		<object-name>data-switch</object-name>
+		<object-name>alt-switch</object-name>
+		<object-name>alt-alert--switch</object-name>
+		<object-name>enter-button</object-name>
+		<condition><not><property>/sim/rendering/rembrandt/enabled</property></not></condition>
+		<emission>
+			<factor-prop>controls/lighting/panel-norm</factor-prop>
+			<red>0.385</red>
+			<green>0.168</green>
+			<blue>0.07</blue>
+		</emission>
+	</animation>
+
 	<!-- Backlighting effects -->
 
 	<effect>
